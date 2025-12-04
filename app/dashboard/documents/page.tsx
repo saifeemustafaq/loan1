@@ -441,7 +441,7 @@ export default function DocumentsPage() {
               </div>
               <div className="flex justify-end gap-3">
                 <Button
-                  variant="outline"
+                  variant="secondary"
                   onClick={() => {
                     setShareModalOpen(false);
                     setDocumentToShare(null);

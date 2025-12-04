@@ -391,7 +391,7 @@ export default function SettingsPage() {
                         Last changed 3 months ago
                       </p>
                     </div>
-                    <Button variant="outline" onClick={handlePasswordChange}>
+                    <Button variant="secondary" onClick={handlePasswordChange}>
                       Change Password
                     </Button>
                   </div>
@@ -416,7 +416,7 @@ export default function SettingsPage() {
                         Add an extra layer of security to your account by requiring a verification code in addition to your password.
                       </p>
                       <Button
-                        variant={privacyPrefs.twoFactorAuth ? "outline" : "primary"}
+                        variant={privacyPrefs.twoFactorAuth ? "secondary" : "primary"}
                         onClick={() => {
                           setPrivacyPrefs({ ...privacyPrefs, twoFactorAuth: !privacyPrefs.twoFactorAuth });
                           alert(privacyPrefs.twoFactorAuth ? "2FA disabled" : "2FA enabled! Check your email for setup instructions.");
@@ -499,8 +499,8 @@ export default function SettingsPage() {
                           </div>
                           {service.connected ? (
                             <Button
-                              variant="outline"
-                              size="small"
+                              variant="secondary"
+                              size="sm"
                               onClick={() => handleDisconnectService(service.id)}
                             >
                               Disconnect
@@ -508,7 +508,7 @@ export default function SettingsPage() {
                           ) : (
                             <Button
                               variant="primary"
-                              size="small"
+                              size="sm"
                               onClick={() => handleConnectService(service.id)}
                             >
                               Connect
@@ -765,7 +765,7 @@ export default function SettingsPage() {
                         Permanently delete your account and all associated data. This action cannot 
                         be undone. Active loan applications will be cancelled.
                       </p>
-                      <Button variant="outline" icon={Trash2} onClick={handleDeleteAccount}>
+                      <Button variant="secondary" icon={Trash2} onClick={handleDeleteAccount}>
                         Delete Account
                       </Button>
                     </div>
@@ -785,7 +785,7 @@ export default function SettingsPage() {
                       <p className="text-sm text-gray-600 mb-4">
                         Have questions about your data or privacy? Our support team is here to help.
                       </p>
-                      <Button variant="outline">Contact Support</Button>
+                      <Button variant="secondary">Contact Support</Button>
                     </div>
                   </div>
                 </div>

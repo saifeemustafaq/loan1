@@ -243,7 +243,7 @@ export default function DocumentUpload({
       <div className="mt-6 flex items-center justify-end gap-3">
         {onCancel && (
           <Button
-            variant="outline"
+            variant="secondary"
             onClick={onCancel}
             disabled={uploading}
           >
